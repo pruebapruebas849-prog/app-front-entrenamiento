@@ -1,0 +1,226 @@
+:root {
+  --bg-body: linear-gradient(135deg, #16203b 0%, #0f1627 100%);
+  --surface: #141d2d;
+  --surface-strong: #0f1727;
+  --surface-muted: #1f3049;
+  --surface-border: #24314a;
+  --text-primary: #e8eef8;
+  --text-secondary: #8b9db4;
+  --text-muted: #7d8fa3;
+  --accent-green: #4caf50;
+  --accent-blue: #5b9bd5;
+  --accent-warning: #f39c12;
+  --accent-danger: #e05454;
+  --accent-orange: #d97706;
+}
+
+/* index.css */
+
+body {
+  margin: 0;
+  font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-body);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+.container-fluid {
+  background: rgba(20, 29, 44, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  margin: 20px;
+  padding: 20px;
+}
+
+.bg-dark {
+  background: linear-gradient(135deg, #121a2a 0%, #17284a 100%) !important;
+  border-radius: 10px;
+}
+
+.btn-outline-light {
+  border-color: var(--accent-blue);
+  color: var(--accent-blue);
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background-color: var(--accent-blue);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(91, 155, 213, 0.3);
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  background: var(--surface);
+}
+
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-dark {
+  background: var(--surface-muted);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-green) 0%, #388e3c 100%);
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(76, 175, 80, 0.25);
+}
+
+.btn-info {
+  background: linear-gradient(135deg, var(--accent-blue) 0%, #2475a3 100%);
+  border: none;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, var(--accent-warning) 0%, #d97706 100%);
+  border: none;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, var(--accent-danger) 0%, #b63737 100%);
+  border: none;
+}
+
+.modal-content {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  background: var(--surface);
+}
+
+.modal-content.nuevo-atleta {
+  background: linear-gradient(180deg, #0b233d 0%, #112a42 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #eef6ff;
+}
+
+.modal-content.nuevo-atleta .modal-header {
+  background: linear-gradient(135deg, #0f3f7f 0%, #184f99 100%);
+}
+
+.modal-content.nuevo-atleta .modal-body {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.modal-content.nuevo-atleta .form-control,
+.modal-content.nuevo-atleta .form-select,
+.modal-content.nuevo-atleta textarea {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #f0f7ff;
+}
+
+.modal-content.nuevo-atleta .form-select {
+  color: #eef6ff;
+}
+
+.modal-content.nuevo-atleta .form-select option {
+  color: #182439;
+  background: #ffffff;
+}
+
+.modal-content.nuevo-atleta .form-control:focus,
+.modal-content.nuevo-atleta .form-select:focus,
+.modal-content.nuevo-atleta textarea:focus {
+  border-color: #66b2ff;
+  box-shadow: 0 0 0 0.2rem rgba(102, 178, 255, 0.22);
+}
+
+.modal-content.nuevo-atleta .form-label {
+  color: #b8d8ff;
+  font-weight: 600;
+}
+
+.modal-content.nuevo-atleta .form-panel {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+}
+
+.modal-content.nuevo-atleta .panel-title {
+  font-size: 0.88rem;
+  letter-spacing: 1px;
+  color: #9ec4ff;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.modal-content.nuevo-atleta .modal-footer {
+  background: transparent;
+}
+
+.modal-content.nuevo-atleta .btn-primary {
+  background: linear-gradient(135deg, #3a8dff 0%, #1f5ddb 100%);
+  border: none;
+}
+
+.modal-content.nuevo-atleta .btn-secondary {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #eef6ff;
+}
+
+.modal-content.nuevo-atleta .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.modal-content.nuevo-atleta .btn-close {
+  filter: brightness(0.9);
+}
+
+.modal-content.text-light .form-control,
+.modal-content.text-light .form-select,
+.modal-content.text-light textarea {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #eef6ff;
+}
+
+.modal-content.text-light .form-control::placeholder,
+.modal-content.text-light textarea::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.modal-content.text-light .form-control:focus,
+.modal-content.text-light .form-select:focus,
+.modal-content.text-light textarea:focus {
+  border-color: #66b2ff;
+  box-shadow: 0 0 0 0.2rem rgba(102, 178, 255, 0.22);
+}
+
+.form-control {
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #f39c12;
+  box-shadow: 0 0 0 0.2rem rgba(243, 156, 18, 0.25);
+}
+
+h2, h4 {
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.nav-item {
+  margin-bottom: 10px;
+}
+
+.position-fixed {
+  position: relative !important;
+}
